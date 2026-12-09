@@ -14,7 +14,7 @@ This repository is not just a MERN stack app; it's a comprehensive MERN CRUD tut
 # Features
 - MERN CRUD Operations: The core of this application, allowing for full management of database entries.
 - Interactive UI: A React-based front end that provides a responsive and engaging user experience.
-- Real-World Application: This MERN stack crud app is more than an example; it's a blueprint for actual market-ready applications.
+- Real-World Application: This MERN stack crud app is more than an example; it's a blueprint for actual market-ready applications.....
 
 # Application CRUD Operations
 - Create: Add new entries to the database.
